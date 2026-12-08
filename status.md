@@ -1,6 +1,6 @@
 # IPTV 更新状态
 
-生成时间：`2026-12-07T02:46:09.678709+00:00`
+生成时间：`2026-12-08T07:12:52.142995+00:00`
 
 仓库：`ttbly/mytvlist`
 
@@ -29,7 +29,7 @@
 
 | 分组 | 数量 |
 |---|---:|
-| 中央台 | 222 |
+| 中央台 | 220 |
 | 卫视 | 230 |
 | 港澳频道 | 93 |
 | 台湾频道 | 55 |
@@ -50,7 +50,7 @@
 | 山东频道 | 13 |
 | 河南频道 | 122 |
 | 湖北频道 | 42 |
-| 湖南频道 | 52 |
+| 湖南频道 | 53 |
 | 广东频道 | 49 |
 | 广西频道 | 26 |
 | 海南频道 | 25 |
@@ -61,19 +61,19 @@
 | 青海频道 | 9 |
 | 宁夏频道 | 1 |
 | 新疆频道 | 4 |
-| 地方及其他 | 275 |
+| 地方及其他 | 276 |
 
 ## 上游源状态
 
 | 状态 | 来源 | 解析数量 | 错误 |
 |---|---|---:|---|
-| ✅ | `iptv-org-cn` | 162 | `` |
+| ✅ | `iptv-org-cn` | 164 | `` |
 | ✅ | `iptv-org-hk` | 18 | `` |
 | ✅ | `iptv-org-mo` | 7 | `` |
 | ✅ | `iptv-org-tw` | 33 | `` |
 | ✅ | `fanmingming-ipv6` | 82 | `` |
 | ✅ | `YanG-1989-Gather` | 27 | `` |
-| ✅ | `hujingguang-ChinaIPTV` | 63 | `` |
+| ✅ | `hujingguang-ChinaIPTV` | 61 | `` |
 | ⚠️ | `frankwuzp-iptv-cn` | 0 | `404 Client Error: Not Found for url: https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/iptv.m3u` |
 | ✅ | `Guovin-iptv-api-result-m3u` | 1596 | `` |
 | ✅ | `Guovin-iptv-api-result-txt` | 1596 | `` |

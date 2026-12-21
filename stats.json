@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T23:57:21.588472+00:00",
+  "generated_at": "2026-12-21T00:35:39.829058+00:00",
   "repo": "ttbly/mytvlist",
-  "total": 1853,
+  "total": 1852,
   "ipv4_or_non_ipv6": 1749,
-  "ipv6": 104,
+  "ipv6": 103,
   "check_streams": false,
   "max_same_channel_urls": 8,
   "group_order": [
@@ -42,8 +42,8 @@
     "地方及其他"
   ],
   "groups": {
-    "中央台": 221,
-    "卫视": 232,
+    "中央台": 220,
+    "卫视": 231,
     "港澳频道": 93,
     "台湾频道": 54,
     "北京频道": 19,
@@ -63,7 +63,7 @@
     "山东频道": 13,
     "河南频道": 122,
     "湖北频道": 42,
-    "湖南频道": 52,
+    "湖南频道": 53,
     "广东频道": 49,
     "广西频道": 26,
     "海南频道": 25,
@@ -77,10 +77,10 @@
     "地方及其他": 276
   },
   "sources": {
-    "Guovin-iptv-api-result-m3u": 1471,
+    "Guovin-iptv-api-result-m3u": 1469,
     "YanG-1989-Gather": 27,
     "fanmingming-ipv6": 82,
-    "hujingguang-ChinaIPTV": 52,
+    "hujingguang-ChinaIPTV": 53,
     "iptv-org-cn": 164,
     "iptv-org-hk": 18,
     "iptv-org-mo": 7,
@@ -126,7 +126,7 @@
     {
       "name": "hujingguang-ChinaIPTV",
       "ok": true,
-      "count": 62,
+      "count": 63,
       "error": ""
     },
     {

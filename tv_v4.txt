@@ -140,7 +140,6 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 CETV-4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 CETV-4,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226724/1.m3u8
 CETV-4,https://zby.130519.xyz/PLTV/11/224/3221226153/index.m3u8
-CGNT 新闻频道,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 CGTN俄语,https://0472.org/hls/cgtne.m3u8
 CGTN法语,https://0472.org/hls/cgtnf.m3u8
 CGTN英语,https://0472.org/hls/cgtn.m3u8
@@ -317,13 +316,13 @@ CHC家庭影院,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 河南卫视,http://173.208.212.130:8181/720p/haws.m3u8
 河南卫视,http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 河南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
-河南卫视,http://113.96.132.22/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=340fcc7126225c8840ca61f9fc4cba7c&wsTime=1798175195&wsSession=dd38bbdd272c0a95a7abed74-179816079574643&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295652905245675
+河南卫视,http://113.96.132.26/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=4790ce9caeb2d4718ab2d3a77fdce8b3&wsTime=1798261579&wsSession=6404212ed68bf958b18531e2-179824718050251&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647665378219
 浙江卫视,http://107.150.60.122/live/zjwshd.m3u8
 浙江卫视,http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 浙江卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798160734-2254bcbc7d236d11f59c88b68fb2e744-0-dc9a929f9daf0def25cde7e5227c88dd
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798247127-aff988a54de6fc111ac0e5f744623d9a-0-262b9a42e052500966a4679a04aeded4
 海南卫视,http://120.76.248.139/live/bfgd/4200000473.m3u8
 海南卫视,https://zby.130519.xyz/PLTV/11/224/3221226154/index.m3u8
 海南卫视,https://livelyws.chinamcache.com/lyws/zb03.m3u8
@@ -333,7 +332,7 @@ CHC家庭影院,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 深圳卫视,http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
 深圳卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
 深圳卫视,http://iptv.huuc.edu.cn/hls/szhd.m3u8
-深圳卫视,https://sztv-hls.sztv.com.cn/AxeFRth/500/547hxgF.m3u8?sign=3353030a78dd0ce629036580cf87a25c&t=6b2dddc1
+深圳卫视,https://zby.130519.xyz/PLTV/11/224/3221225728/index.m3u8
 湖北卫视,http://107.150.60.122/live/hbwshd.m3u8
 湖北卫视,http://120.76.248.139/live/bfgd/4200000102.m3u8
 湖北卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
@@ -373,13 +372,13 @@ CHC家庭影院,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 重庆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
 重庆卫视,http://iptv.huuc.edu.cn/hls/cqhd.m3u8
 重庆卫视,https://zby.130519.xyz/PLTV/11/224/3221226171/index.m3u8
-重庆卫视,http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612250905/app_2/_definst_/ls_2.stream/chunklist.m3u8
+重庆卫视,http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612260905/app_2/_definst_/ls_2.stream/chunklist.m3u8
 陕西农林卫视,https://live.chinacert.cftest5.cn/cnmg/live/956904896
 陕西卫视,http://107.150.60.122/live/snwshd.m3u8
 陕西卫视,http://192.151.150.154/live/snwshd.m3u8
 陕西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
 陕西卫视,https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-陕西卫视,http://stream.snrtv.com/sxbc-star-aoCEW0.m3u8
+陕西卫视,http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8
 青海卫视,http://107.150.60.122/live/qhws.m3u8
 青海卫视,http://120.76.248.139/live/bfgd/4200000111.m3u8
 青海卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
@@ -408,9 +407,9 @@ Global News,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
 Golden Jade (1080p),http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 HKS,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 Hong Kong International Business Channel (1080p),https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
-HOY 76,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
-HOY 77,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
-HOY 78,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+HOY 76,http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
+HOY 77,http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
+HOY 78,http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 HOY Infotainment (1080p),https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 HOY TV (1080p),https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 J2,https://hls-gateway.vpstv.net/streams/476932.m3u8
@@ -422,9 +421,9 @@ Mei Ah Movie Channel (1080p),http://103.172.187.30:12000/stream/mytv/null-2/mast
 mnews,https://ythls.armelin.one/channel/UC4LjkybVKXCDlneVXlKAbmw.m3u8
 Momo 1,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV04.m3u8
 Momo 2,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV05.m3u8
-now Baogu Movies,http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
-now Baogu Superstars,http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
-now Chinese Drama Channel,http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+now Baogu Movies,http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
+now Baogu Superstars,http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
+now Chinese Drama Channel,http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 NU,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV10.m3u8
 NU2,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV14.m3u8
 Pet Club TV,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
@@ -451,7 +450,7 @@ Viutv,http://r.jdshipin.com/TcKr2
 Viutv,http://r.jdshipin.com/vSJvl
 Viutv,http://smt.1678520.xyz/smt3.2.3.php?id=viu1_twn
 ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
-ViuTVsix,http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+ViuTVsix,http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 东森财经新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
 中视新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
 信大,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV07.m3u8
@@ -498,7 +497,7 @@ AXN Asia Taiwan (1080p),http://125.227.210.55:4050/VideoInput/play.ts
 Beautiful Life TV (720p),https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 CGNTV Chinese (1080p),https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 Cinemax Asia Taiwan (1080p),http://125.227.210.55:1001/VideoInput/play.ts
-CTi Entertainment,http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+CTi Entertainment,http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 CTi Variety (720p),http://23.237.10.66:16372
 CTS (1080p),rtmp://59.124.75.138:1935/sat/tv111
 CTS News,http://seb.sason.top/sc/hsxw_fhd.m3u8
@@ -508,9 +507,9 @@ Dali TV (720p),http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 Discovery Asia Taiwan (1080p),http://125.227.210.55:1004/VideoInput/play.ts
 EBC Financial News (1080p),http://seb.sason.top/sc/dscjxw_fhd.m3u8
 EBC Foreign Movie,http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
-EBC Movie,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+EBC Movie,http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
 EBC News (1080p),http://seb.sason.top/sc/dsxw_fhd.m3u8
-EBC Variety,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
+EBC Variety,http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
 FTV (Taiwan) (720p),http://seb.sason.top/ptv/ftv.php?id=ms
 FTV One (720p),http://seb.sason.top/ptv/ftv.php?id=dy
 Good 2 (720p),https://live.streamingfast.net/osmflivech2.m3u8
@@ -526,10 +525,10 @@ Supreme Master TV (720p),https://lbs-us1.suprememastertv.com/720p.m3u8
 Taiwan Indigenous TV (720p),https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 TTV (Taiwan) (720p),http://162.19.247.76:22222/live/taishi/index.m3u8
 TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
-Videoland Drama,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
-Videoland Max TV,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
-Videoland Movie,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
-Videoland Sports,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+Videoland Drama,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
+Videoland Max TV,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
+Videoland Movie,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
+Videoland Sports,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 WXTV (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 三立台湾,https://hls-gateway.vpstv.net/streams/477050.m3u8
 三立新闻,https://hls-gateway.vpstv.net/streams/492922.m3u8
@@ -1309,13 +1308,13 @@ WXTV (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/ch
 湖南公共,https://stream1.freetv.fun/hu-nan-gong-gong-7.m3u8
 湖南国际,https://stream1.freetv.fun/hu-nan-guo-ji-2.ctv
 湖南国际,https://stream1.freetv.fun/hu-nan-guo-ji-4.ctv
-湖南国际频道,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MTg5MjU1JnV1aWQ9ODFkOGE0MDFhNWQxNDFhNmJmYTIwZTczNjQyZjY5NTYmcz03ZTE0MmRiMjE2ZWM1MjdkNmQ2ZDhjNTljYjVhMzg2MiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
+湖南国际频道,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mjc1NjUzJnV1aWQ9MzVjMGI1MDg2OGMzNDVhMmEwNGVlYWVhY2Y3YTZmNDQmcz1jNDM0MThkM2Y4YWQ0YWMzMTZkMDU3MzFkN2FkNzFiYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
 湖南娱乐,https://stream1.freetv.fun/hu-nan-yu-le-3.m3u8
 湖南娱乐,https://stream1.freetv.fun/hu-nan-yu-le-9.ctv
-湖南娱乐频道,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MTg5MjIyJnV1aWQ9MDQzM2U0NTY3MmMxNGM3MmIwZWQwYjE5ODVkNjQxMWQmcz02YzQ0MzYwMThmNjQ0NDYzNTE0ZWE1NmZjYjBlYjc4YiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8
+湖南娱乐频道,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODI3NTYyMCZ1dWlkPTBmMzk2ODE3ZmY5MzQ0NzdiM2E0MjI5OGY2NGJkNWIwJnM9MDk5MzVjNDBmZmM2MjEzMmFiZmFjMjBiZDcwNDhmM2UmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNYLMPP360.m3u8
 湖南教育,https://stream1.freetv.fun/hu-nan-jiao-yu-6.ctv
 湖南爱晚,http://php.jdshipin.com:8880/iptv.php?id=hngg
-湖南爱晚,http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTgxODkyMDQmdXVpZD1hZTQ0ZTdlYzUxY2M0NThhOThmMmMzY2NmMjZlY2I2OSZzPTczMjZkZjhmNzM5Nzg1NmJkMTdmYTg3N2ZhMjZhYjgxJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNGGMPP360.m3u8
+湖南爱晚,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mjc1NjA0JnV1aWQ9NjA4ZDUxZTU4ZTliNDFkZWFjZDYzNmIxM2EyYjZjOTQmcz1kMWY1MTk5OWJkYzA4ZDFkN2YxNDI3NGJkMWI0ZTNhNyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
 湖南电影,http://php.jdshipin.com:8880/iptv.php
 湖南电影,https://stream1.freetv.fun/hu-nan-dian-ying-2.ctv
 湖南电视剧,https://stream1.freetv.fun/hu-nan-dian-shi-ju-12.m3u8
@@ -1323,31 +1322,31 @@ WXTV (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/ch
 湖南电视剧,https://stream1.freetv.fun/hu-nan-dian-shi-ju-2.m3u8
 湖南电视剧,https://stream1.freetv.fun/hu-nan-dian-shi-ju-3.m3u8
 湖南电视剧,https://stream1.freetv.fun/hu-nan-dian-shi-ju-7.m3u8
-湖南电视剧,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgxODkyNjMmdXVpZD03ZWMyZjZkYWFjMGI0OTE4OWE4ZDNkNzM5ZTNmM2NjMiZzPWE1ZjYwY2NlNWZhYjExMTJlYzVlOGIzZTFkOGVkZGYzJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
+湖南电视剧,http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1od19waG9uZSZlcz0xNzk4Mjc1NjYxJnV1aWQ9NThjMTJkYjJiMGZlNGY4MzhhNTZhMzE2NTcyMGM2ZGQmcz1kMzIwYjFkNjU0MTkxOTdiZjQ1NjQwM2QxNDlkODVjOSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSJMPP360.m3u8
 湖南经视,https://stream1.freetv.fun/hu-nan-jing-shi-1.m3u8
 湖南经视,https://stream1.freetv.fun/hu-nan-jing-shi-15.ctv
 湖南经视,https://stream1.freetv.fun/hu-nan-jing-shi-2.m3u8
 湖南经视,https://stream1.freetv.fun/hu-nan-jing-shi-5.m3u8
 湖南经视,https://stream1.freetv.fun/hu-nan-jing-shi-6.m3u8
-湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MTg5MjMwJnV1aWQ9MzI1MTllM2RkZGU5NGFmZjhhYWU1ODdhYjhjYjRhYjEmcz05ZGQ5ZThlYjZjOGYxZTA5ZGM0MWFhZWEwMGMxY2I1ZSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
+湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mjc1NjI5JnV1aWQ9ODBkMTUzNDhhMzMyNDk2NjgzOTg0Zjc4NDFjMWM3ZjEmcz02ZTRmNjM1ZDFkZDM2ZjczNmFmZjEyNDExOTM4MTZkNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
 湖南都市,https://stream1.freetv.fun/hu-nan-du-shi-13.m3u8
 湖南都市,https://stream1.freetv.fun/hu-nan-du-shi-4.m3u8
 湖南都市,https://stream1.freetv.fun/hu-nan-du-shi-6.ctv
 湖南都市,https://stream1.freetv.fun/hu-nan-du-shi-8.m3u8
 湖南都市,https://stream1.freetv.fun/hu-nan-du-shi-9.m3u8
-湖南都市,http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTgxODkyMTMmdXVpZD0zNmNjODlhMzcwMTk0NTljODI3MDMwYzI5MWIzZDA5NSZzPTZjY2QzNGI1ZDhhYmE5NTYzMWQ1MmM0ZmIxYTE5ZTJjJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSMPP360.m3u8
+湖南都市,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mjc1NjEyJnV1aWQ9ZTY3MGM2MzkyYmU3NGNiYmJlM2JlZjE3YmUyYjg1OGYmcz0wYzE5ZTJhMWJmYTU0MTIyMTkxNzUwOTRmYzE4ZDQ5MSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-13.m3u8
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-19.m3u8
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-22.m3u8
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-34.m3u8
 金鹰卡通,https://zby.130519.xyz/PLTV/11/224/3221226094/index.m3u8
-金鹰卡通,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODE4OTI0NyZ1dWlkPWM2N2VlMGE3MzNjNjQwY2NiNmJkOTM3OWZkYzAyYzYyJnM9OTdlOTUzNjQ3Y2IyMjgyNjRhZmZlMTkzMDRkNTYxYzkmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYKTMPP360.m3u8
+金鹰卡通,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mjc1NjQ1JnV1aWQ9YTQ4ZGZmNzAyMGQ3NGU0ZThlZDRjNzBjOTEzNDA3MzMmcz1mYjY1ZmUyOGMxNGY2Y2M5MTllMmE4OTI4MWJiNzRmYSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8
 金鹰纪实,http://iptv.huuc.edu.cn/hls/gedocu.m3u8
 金鹰纪实,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226667/1.m3u8
 金鹰纪实,https://hls-gateway.vpstv.net/streams/708834.m3u8
 金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-22.ctv
 金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-35.m3u8
-长沙新闻频道,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODE4OTI3MSZ1dWlkPTQzNzQ3NWJiOTljMDQ5YTM4NjQzNWJiMzM4ODc1NWY2JnM9MjRhMmMwYTY1MzRkN2EzNzYwOWM3NDJkMzc0MjEyMjQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSXWMPP360.m3u8
+长沙新闻频道,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mjc1NjY5JnV1aWQ9Mjg2MDIzYjc2ZDI1NGE4YThkMWQ3N2VhODE0YzVlYjMmcz02ODJmNmYzNDgwYmI4NzVhZTUyMzJiYTc2Nzg0ZTRjNCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
 长沙新闻综合,http://ls.qingting.fm/live/4877.m3u8
 
 广东频道,#genre#
@@ -1601,7 +1600,7 @@ Guangdong Satellite TV,https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
-Harbin Comprehensive News Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+Harbin Comprehensive News Channel,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 Harbin Movie Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 Hebei TV (540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 Hebi News Channel (480p),http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
@@ -1686,7 +1685,6 @@ Xiamen Star TV China,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u
 Xinjiang TV 1,https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 Xinjiang TV 2,http://110.153.180.106:55555/out_3/index.m3u8
 Xinjiang TV 3,http://110.153.180.106:55555/out_2/index.m3u8
-Xinjiang TV 5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 Xinjiang TV 8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 Xizang TV Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang TV Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8

@@ -1,6 +1,6 @@
 # IPTV 更新状态
 
-生成时间：`2026-12-28T01:29:37.346078+00:00`
+生成时间：`2026-12-29T03:54:31.705080+00:00`
 
 仓库：`ttbly/mytvlist`
 
@@ -8,8 +8,8 @@
 
 | 项目 | 数量 |
 |---|---:|
-| 全部频道源 | 1864 |
-| IPv4/非 IPv6 | 1760 |
+| 全部频道源 | 1863 |
+| IPv4/非 IPv6 | 1759 |
 | IPv6 | 104 |
 | 同一频道最多保留线路数 | 8 |
 
@@ -29,7 +29,7 @@
 
 | 分组 | 数量 |
 |---|---:|
-| 中央台 | 221 |
+| 中央台 | 220 |
 | 卫视 | 232 |
 | 港澳频道 | 100 |
 | 台湾频道 | 58 |
@@ -73,7 +73,7 @@
 | ✅ | `iptv-org-tw` | 36 | `` |
 | ✅ | `fanmingming-ipv6` | 82 | `` |
 | ✅ | `YanG-1989-Gather` | 27 | `` |
-| ✅ | `hujingguang-ChinaIPTV` | 62 | `` |
+| ✅ | `hujingguang-ChinaIPTV` | 61 | `` |
 | ⚠️ | `frankwuzp-iptv-cn` | 0 | `404 Client Error: Not Found for url: https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/iptv.m3u` |
 | ✅ | `Guovin-iptv-api-result-m3u` | 1596 | `` |
 | ✅ | `Guovin-iptv-api-result-txt` | 1596 | `` |
